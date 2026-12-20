@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#174ea6">
+    <title>世界史探究｜共通テスト学習</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="site-title" href="#" data-screen-target="home">
+        世界史探究
+        <span>共通テスト学習</span>
+      </a>
+
+      <nav class="main-nav" aria-label="メインメニュー">
+        <button class="nav-button is-current" type="button"
+          data-screen-target="home" aria-current="page">ホーム</button>
+        <button class="nav-button" type="button"
+          data-screen-target="study">学習する</button>
+        <button class="nav-button" type="button"
+          data-screen-target="record">学習記録</button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="screen" data-screen="home">
+        <div class="hero">
+          <p class="eyebrow">2027年度 大学入学共通テスト</p>
+          <h1>世界史探究を、<br>毎日の学習に。</h1>
+          <p class="hero-copy">
+            知識をつなげて、世界史を得点力に変えていきましょう。
+          </p>
+          <button class="button button-primary" type="button"
+            data-screen-target="study">学習をはじめる</button>
+        </div>
+
+        <h2 class="section-title">学習メニュー</h2>
+        <div class="menu-grid">
+          <button class="menu-card" type="button" data-screen-target="study">
+            <span class="card-number">01</span>
+            <span class="card-title">問題を解く</span>
+            <span class="card-copy">問題を選んで学習を始めます</span>
+            <span class="card-arrow" aria-hidden="true">→</span>
+          </button>
+          <button class="menu-card" type="button" data-screen-target="record">
+            <span class="card-number">02</span>
+            <span class="card-title">学習記録</span>
+            <span class="card-copy">これまでの取り組みを確認します</span>
+            <span class="card-arrow" aria-hidden="true">→</span>
+          </button>
+        </div>
+        <p class="notice">問題や学習記録の機能は、これから順番に追加します。</p>
+      </section>
+
+      <section class="screen" data-screen="study" hidden>
+        <p class="eyebrow">STUDY</p>
+        <h1 class="page-title">学習する</h1>
+        <div class="placeholder">
+          <span class="badge">準備中</span>
+          <h2>問題を解く画面を準備しています</h2>
+          <p>次の段階で、問題数・出題形式・時代や地域を選べるようにします。</p>
+        </div>
+        <button class="button button-secondary" type="button"
+          data-screen-target="home">ホームに戻る</button>
+      </section>
+
+      <section class="screen" data-screen="record" hidden>
+        <p class="eyebrow">YOUR RECORD</p>
+        <h1 class="page-title">学習記録</h1>
+        <div class="placeholder">
+          <span class="badge">準備中</span>
+          <h2>これから学習記録を保存します</h2>
+          <p>回答回数や正解率を、このブラウザに保存する予定です。</p>
+        </div>
+        <button class="button button-secondary" type="button"
+          data-screen-target="home">ホームに戻る</button>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>世界史探究｜自分専用の学習サイト</p>
+      <p>学習記録はこのブラウザ内に保存する設計です。</p>
+    </footer>
+  </body>
+</html>
